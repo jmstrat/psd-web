@@ -11,6 +11,7 @@ const metadataDiscoveryPaths = [
 // xAxisName: Override the x axis that is used
 // xMin / xMax: Limits the X range that is read
 // slice: Configures multidimensional cuts by dimension or by axis name (see below)
+// invalidFallback: Number to replace invalid data (such as NaN / Infinity)
 
 /*
 Slice Options:
