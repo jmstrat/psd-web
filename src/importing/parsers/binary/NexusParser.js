@@ -283,7 +283,7 @@ export class NexusParser extends BaseParser {
   #findDefaultDataPath () {
     let entryName = "entry"
 
-    const defaultEntry = this.file.attrs["default"]?.value
+    const defaultEntry = this.file.attrs?.["default"]?.value
 
     if (defaultEntry) {
       entryName = defaultEntry
@@ -292,7 +292,7 @@ export class NexusParser extends BaseParser {
     const entry = this.file.get(`/${entryName}`) || this.file.get(entryName)
 
     if (entry) {
-      const defaultData = entry.attrs["default"]?.value
+      const defaultData = entry.attrs?.["default"]?.value
       if (defaultData) {
         return this.#joinPath(entryName, defaultData)
       }
